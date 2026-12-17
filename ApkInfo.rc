@@ -1,0 +1,20 @@
+#include <windows.h>
+#include "resource.h"
+
+1 24 "app.manifest"
+
+IDI_APPICON ICON "assets\\app.ico"
+
+IDB_PHONE     BITMAP "assets\\phone.bmp"
+IDB_FLOPPY    BITMAP "assets\\floppy.bmp"
+IDB_BOX       BITMAP "assets\\box.bmp"
+IDB_MAGNIFIER BITMAP "assets\\magnifier.bmp"
+IDB_CLOCK     BITMAP "assets\\clock.bmp"
+IDB_DOC       BITMAP "assets\\doc.bmp"
+IDB_PENCIL    BITMAP "assets\\pencil.bmp"
+IDB_STAR      BITMAP "assets\\star.bmp"
+IDB_PLUS      BITMAP "assets\\plus.bmp"
+IDB_COPY      BITMAP "assets\\copy.bmp"
+
+IDR_PERMDAT   RCDATA "data\\permission.dat"
+IDR_SOINFODAT RCDATA "data\\soinfo.dat"
